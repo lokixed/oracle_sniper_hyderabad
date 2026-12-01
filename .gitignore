@@ -18,3 +18,8 @@ venv/
 Thumbs.db
 .vscode/
 .idea/
+
+.secrets
+
+# Local secrets folder (API keys, config details)
+.secrets/
