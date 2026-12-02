@@ -12,7 +12,7 @@ concurrency:
 jobs:
   snipe:
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v7
         with:
@@ -57,4 +57,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
           REF: ${{ github.ref_name }}
-        run: gh workflow run oci-sniper.yml --repo "$REPO" --ref "$REF"
+        run: |
+          echo "Pausing 5 minutes before the next run (avoids OCI 429 rate limits)"
+          sleep 300
+          gh workflow run oci-sniper.yml --repo "$REPO" --ref "$REF"
