@@ -10,7 +10,7 @@ The GitHub Actions workflow explicitly sets `OCI_REGION=ap-hyderabad-1`. The Pyt
 
 - Region: `ap-hyderabad-1` (India South / Hyderabad)
 - Shape: `VM.Standard.A1.Flex`
-- Sizes tried: `2 OCPU / 12 GB`, then `1 OCPU / 6 GB`
+- Size: `2 OCPU / 8 GB` (only this size is tried; set `SHAPE_CONFIGS` to change it)
 - Ubuntu: 24.04 ARM
 - Boot volume: 100 GB
 - Retry interval: 60 seconds

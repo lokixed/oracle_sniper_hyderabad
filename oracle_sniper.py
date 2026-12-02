@@ -46,7 +46,7 @@ if "PRIVATE KEY" in SSH_PUBLIC_KEY or not SSH_PUBLIC_KEY.startswith(("ssh-", "ec
 SUBNET_OCID, IMAGE_OCID = env("OCI_SUBNET_OCID"), env("OCI_IMAGE_OCID")
 AVAILABILITY_DOMAIN = env("OCI_AVAILABILITY_DOMAIN")
 SHAPE = env("SHAPE", "VM.Standard.A1.Flex")
-SHAPE_CONFIGS = parse_shapes(env("SHAPE_CONFIGS", "2:12,1:6"))
+SHAPE_CONFIGS = parse_shapes(env("SHAPE_CONFIGS", "2:8"))
 IS_FLEX = SHAPE.endswith(".Flex")
 if not IS_FLEX: SHAPE_CONFIGS = [(0,0)]
 BOOT_VOLUME_GB = int(env("BOOT_VOLUME_GB", "100"))
