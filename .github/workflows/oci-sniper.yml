@@ -58,6 +58,6 @@ jobs:
           REPO: ${{ github.repository }}
           REF: ${{ github.ref_name }}
         run: |
-          echo "Pausing 5 minutes before the next run (avoids OCI 429 rate limits)"
-          sleep 300
+          echo "Pausing 2 minutes before the next run (avoids OCI 429 rate limits)"
+          sleep 120
           gh workflow run oci-sniper.yml --repo "$REPO" --ref "$REF"
